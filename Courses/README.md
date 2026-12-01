@@ -17,6 +17,7 @@
 | **[SCRUMstudy](https://www.scrumstudy.com/)** | 🌐 |
 | **[SENAI Cursos Livres](https://www.sp.senai.br/cursos/cursos-livres)** | 🇧🇷 |
 | **[SkillFront](https://www.skillfront.com/)** | 🌐 |
+| **[SocRadar University](https://university.socradar.io/home)** | 🌐 |
 | **[TCL Academy](https://thecyberledger.org/)** | 🌐 |
 | **[The Council for Six Sigma Certification](https://www.sixsigmacouncil.org/)** | 🌐 |
 | **[The Hackers Labs](https://labs.thehackerslabs.com/login)** | 🌐 |
