@@ -1,27 +1,56 @@
 ### 📊 Courses & Certifications Platforms
 
-| Platform | Scope |
-| :--- | :---: |
-| **[6SIGMAstudy](https://www.6sigmastudy.com/)** | 🌐 |
-| **[CyberWarfare Labs](https://cyberwarfare.live/)** | 🌐 |
-| **[Cybrary](https://www.cybrary.it/)** | 🌐 |
-| **[Eu Capacito](https://www.eucapacito.com.br/todos-os-cursos/)** | 🇧🇷 |
-| **[Fortinet Training](https://www.fortinet.com/br/nse-training)** | 🌐 |
-| **[Fundação Bradesco EV](https://www.ev.org.br/cursos)** | 🇧🇷 |
-| **[Hack & Fix Academy](https://academy.hackandfix.com/)** | 🌐 |
-| **[Intel Certifications & Training](https://www.intel.com/content/www/us/en/corporate/certification-training.html)** | 🌐 |
-| **[ISC² Training](https://www.isc2.org/training)** | 🌐 |
-| **[ItCerts Professional Certifications](https://www.itcerts.ca/)** | 🌐 |
-| **[Management and Strategy Institute](https://www.msicertified.com/)** | 🌐 |
-| **[Mastermind Assurance](https://learn.mastermindassurance.com/)** | 🌐 |
-| **[Qualys Training](https://www.qualys.com/training#self-paced)** | 🌐 |
-| **[SCRUMstudy](https://www.scrumstudy.com/)** | 🌐 |
-| **[SENAI Cursos Livres](https://www.sp.senai.br/cursos/cursos-livres)** | 🇧🇷 |
-| **[SkillFront](https://www.skillfront.com/)** | 🌐 |
-| **[SocRadar University](https://university.socradar.io/home)** | 🌐 |
-| **[TCL Academy](https://thecyberledger.org/)** | 🌐 |
-| **[The Council for Six Sigma Certification](https://www.sixsigmacouncil.org/)** | 🌐 |
-| **[The Hackers Labs](https://labs.thehackerslabs.com/login)** | 🌐 |
-| **[TryHackme](https://tryhackme.com/)** | 🌐 |
+Platforms for courses, certifications, and hands-on labs, grouped by area. 
+> 🇧🇷 = Brazil·<br>
+> 🌐 = International.
+
+---
+
+#### 🛡️ Cybersecurity & Certifications
+
+| Platform | What you'll find | Scope |
+| :--- | :--- | :---: |
+| [Cybrary](https://www.cybrary.it/) | Video courses and certification prep paths | 🌐 |
+| [Fortinet Training](https://www.fortinet.com/br/nse-training) | Free self-paced courses and Fortinet certifications | 🌐 |
+| [Hack & Fix Academy](https://academy.hackandfix.com/) | Short cybersecurity, GRC, and fraud prevention certifications | 🌐 |
+| [ISC2 Training](https://www.isc2.org/training) | CC, CISSP, and CCSP certifications | 🌐 |
+| [ITCERTS](https://www.itcerts.ca/) | Standards-based certifications (ISO, NIST, AI, privacy, GRC) | 🌐 |
+| [Mastermind Assurance](https://learn.mastermindassurance.com/) | ISO/IEC 27001, 42001, and 27701 Lead Auditor | 🌐 |
+| [Qualys Training](https://www.qualys.com/training#self-paced) | Free vulnerability management and cloud security courses | 🌐 |
+| [SOCRadar University](https://university.socradar.io/home) | Free threat intelligence and AI security courses (CPE credits) | 🌐 |
+| [TCL Academy](https://thecyberledger.org/) | Low-cost cybersecurity and AI security certifications | 🌐 |
+
+---
+
+#### 🧪 Hands-on Labs & CTF
+
+| Platform | What you'll find | Scope |
+| :--- | :--- | :---: |
+| [CyberWarFare Labs](https://cyberwarfare.live/) | Red team, cloud, and AI security labs | 🌐 |
+| [The Hackers Labs](https://labs.thehackerslabs.com/) | Free vulnerable machines (CTF) | 🌐 |
+| [TryHackMe](https://tryhackme.com/) | Guided labs, learning paths, and certifications | 🌐 |
+
+---
+
+#### 📈 Management, Quality & Agile
+
+| Platform | What you'll find | Scope |
+| :--- | :--- | :---: |
+| [6SIGMAstudy](https://www.6sigmastudy.com/) | Six Sigma certifications | 🌐 |
+| [Management and Strategy Institute](https://www.msicertified.com/) | Six Sigma, project, and business management certifications | 🌐 |
+| [SCRUMstudy](https://www.scrumstudy.com/) | Scrum and Agile certifications | 🌐 |
+| [SkillFront](https://www.skillfront.com/) | ISO, Lean, and Agile associate certifications | 🌐 |
+| [The Council for Six Sigma Certification](https://www.sixsigmacouncil.org/) | Six Sigma certifications | 🌐 |
+
+---
+
+#### 🎓 General Tech Education
+
+| Platform | What you'll find | Scope |
+| :--- | :--- | :---: |
+| [Eu Capacito](https://www.eucapacito.com.br/todos-os-cursos/) | Free introductory tech courses from partner companies | 🇧🇷 |
+| [Fundação Bradesco EV](https://www.ev.org.br/cursos) | Free courses on AI, productivity, and technology | 🇧🇷 |
+| [Intel Certifications & Training](https://www.intel.com/content/www/us/en/corporate/certification-training.html) | AI, edge, and developer training | 🌐 |
+| [SENAI Cursos Livres](https://www.sp.senai.br/cursos/cursos-livres) | Short in-person IT courses | 🇧🇷 |
 
 ---
