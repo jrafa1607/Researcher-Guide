@@ -27,6 +27,7 @@ Platforms for courses, certifications, and hands-on labs, grouped by area.
 | Platform | What you'll find | Scope |
 | :--- | :--- | :---: |
 | [CyberWarFare Labs](https://cyberwarfare.live/) | Red team, cloud, and AI security labs | 🌐 |
+| [Hackviser](https://app.hackviser.com/home) | Free security labs | 🌐 |
 | [The Hackers Labs](https://labs.thehackerslabs.com/) | Free vulnerable machines (CTF) | 🌐 |
 | [TryHackMe](https://tryhackme.com/) | Guided labs, learning paths, and certifications | 🌐 |
 
