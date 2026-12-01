@@ -3,6 +3,7 @@
 | Platform | Scope |
 | :--- | :---: |
 | **[6SIGMAstudy](https://www.6sigmastudy.com/)** | 🌐 |
+| **[CyberWarfare Labs](https://cyberwarfare.live/)** | 🌐 |
 | **[Cybrary](https://www.cybrary.it/)** | 🌐 |
 | **[Eu Capacito](https://www.eucapacito.com.br/todos-os-cursos/)** | 🇧🇷 |
 | **[Fortinet Training](https://www.fortinet.com/br/nse-training)** | 🌐 |
