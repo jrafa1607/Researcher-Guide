@@ -6,7 +6,7 @@ This repository is a curated collection of tools, platforms, and resources that 
 | **[Research Library](Research%20Library/)** | Indexing databases and digital libraries to search and download peer-reviewed literature. |
 | **[Journals](Journals/)** | Journals and book series for submitting research. |
 | **[Tools](Tools/)** | Writing, proofreading, reference management, plagiarism checking, systematic review (SLR), and bibliometric tools. |
-| **[Events, Boards & Committees](Events%2C%20Boards%20%26%20Committees/)** | Call-for-papers guides and international and national conferences, symposiums, and academic forums. |
+| **[Events, Boards & Committees](Events%2C%20Boards%20%26%20Committees/)** | Call-for-papers guides and international and national events. |
 | **[Software Registry](Software%20Registry/)** | Step-by-step guide to registering software with INPI (Brazil). |
 | **[Courses](Courses/)** | Course and certification platforms. |
 
