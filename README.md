@@ -3,7 +3,7 @@ This repository is a curated collection of tools, platforms, and resources that 
 
 | Section | Description |
 | :--- | :--- |
-| **[Research Library](Research%20Library/)** | Indexing databases and digital libraries to search and download peer-reviewed literature. |
+| **[Research Library](Research%20Library/)** | Indexing databases and digital libraries to search peer-reviewed literature. |
 | **[Journals](Journals/)** | Journals and book series for submitting research. |
 | **[Tools](Tools/)** | Writing, proofreading, reference management, plagiarism checking, SLR, etc. |
 | **[Events, Boards & Committees](Events%2C%20Boards%20%26%20Committees/)** | Call-for-papers guides and international and national events. |
