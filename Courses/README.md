@@ -14,6 +14,7 @@
 | **[ItCerts Professional Certifications](https://www.itcerts.ca/)** | 🌐 |
 | **[Management and Strategy Institute](https://www.msicertified.com/)** | 🌐 |
 | **[Mastermind Assurance](https://learn.mastermindassurance.com/)** | 🌐 |
+| **[Qualys Training](https://www.qualys.com/training#self-paced)** | 🌐 |
 | **[SCRUMstudy](https://www.scrumstudy.com/)** | 🌐 |
 | **[SENAI Cursos Livres](https://www.sp.senai.br/cursos/cursos-livres)** | 🇧🇷 |
 | **[SkillFront](https://www.skillfront.com/)** | 🌐 |
