@@ -13,7 +13,9 @@ This repository is a curated collection of tools, platforms, and resources that 
 ---
 
 #### ⚖️ License
-This work is licensed under the **[Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**. You may share and adapt it for any purpose, as long as you give appropriate credit to the author. **How to cite:** Evangelista, J. R. G. (2026). *Researcher Guide*. GitHub. https://github.com/jrafa1607/Researcher-Guide
+This work is licensed under the **[Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**. You may share and adapt it for any purpose, as long as you give appropriate credit to the author. 
+
+**How to cite:** Evangelista, J. R. G. (2026). *Researcher Guide*. GitHub. https://github.com/jrafa1607/Researcher-Guide
 
 **Copyright © 2026 João Rafael.**
 
