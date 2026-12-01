@@ -1,6 +1,6 @@
-### 📊 Courses, CTFs & Certifications Plataforms
+### 📊 Courses & Certifications Platforms
 
-| Plataforms | Scope |
+| Platform | Scope |
 | :--- | :---: |
 | **[6SIGMAstudy](https://www.6sigmastudy.com/)** | 🌐 |
 | **[Cybrary](https://www.cybrary.it/)** | 🌐 |

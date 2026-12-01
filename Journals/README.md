@@ -18,9 +18,6 @@
 | **[IEEE Latin America Transactions](https://latamt.ieeer9.org/index.php/transactions)** | 🌐 |
 | **[IFIP Advances in Information and Communication Technology](https://www.springer.com/series/6102)** | 🌐 |
 | **[Indian Journal of Science and Technology](https://indjst.org/)** | 🌐 |
-| **[International Journal of Computer Applications (IJCA)](https://www.ijcaonline.org/)** | 🌐 |
-| **[International Journal of Development Research (IJDR)](https://www.journalijdr.com/)** | 🌐 |
-| **[International Journal of Recent Scientific Research (IJRSR)](http://www.recentscientific.com/)** | 🌐 |
 | **[Journal of Applied Security Research](https://www.tandfonline.com/journals/wasr20)** | 🌐 |
 | **[Lecture Notes in Business Information Processing (LNBIP)](https://www.springer.com/series/7911)** | 🌐 |
 | **[Lecture Notes in Computer Science (LNCS)](https://link.springer.com/series/558)** | 🌐 |

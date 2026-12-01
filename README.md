@@ -1,19 +1,21 @@
 ### 📊🤖 Researcher Guide
-This repository serves as a centralized collection of tools, platforms, and resources to support researchers in **Academic Writing, Literature Reviews, and Scientific Research**. It is designed to assist at every stage of the scientific method, from discovery to publication. This repository emphasizes practical discovery, literature management, and structural knowledge across various stages of the scientific research pipeline.
+This repository is a curated collection of tools, platforms, and resources that support researchers in **Academic Writing, Literature Reviews, and Scientific Research**, from discovery to publication. It focuses on practical discovery, literature management, and the knowledge needed at each stage of the scientific research pipeline.
 
-| Category | Description |
+| Section | Description |
 | :--- | :--- |
-| **Writing & Editing** | Tools for drafting, formatting, and proofreading scientific papers. |
-| **Reference Management** | Software to organize, cite, and manage academic references and bibliographies. |
-| **Systematic Review** | Frameworks and tools dedicated to executing Systematic Literature Reviews (SLR). |
-| **Periodicals & Databases** | Major indexing platforms and journals to search and download scientific literature. |
-| **Research Events** | Notable international and national conferences, symposiums, and academic forums. |
-| **Methodology Support** | Frameworks, guidelines, and standards for conducting rigorous scientific experiments. |
+| **[Research Library](Research%20Library/)** | Indexing databases and digital libraries to search and download peer-reviewed literature. |
+| **[Journals](Journals/)** | Journals and book series for submitting research. |
+| **[Tools](Tools/)** | Writing, proofreading, reference management, plagiarism checking, systematic review (SLR), and bibliometric tools. |
+| **[Events, Boards & Committees](Events%2C%20Boards%20%26%20Committees/)** | Call-for-papers guides and international and national conferences, symposiums, and academic forums. |
+| **[Software Registry](Software%20Registry/)** | Step-by-step guide to registering software with INPI (Brazil). |
+| **[Courses](Courses/)** | Course and certification platforms. |
 
 ---
 
-#### ⚖️ Intellectual Property (IP) Notice
-All source code, documentation, and research methodologies contained in this repository are the exclusive Intellectual Property of the author. All rights reserved. Use of this content for academic or professional purposes must include proper citation and attribution to the original research.
+#### ⚖️ License
+This work is licensed under the **[Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**. You may share and adapt it for any purpose, as long as you give appropriate credit to the author.
+
+**How to cite:** Evangelista, J. R. G. (2026). *Researcher Guide*. GitHub. https://github.com/jrafa1607/Researcher-Guide
 
 **Copyright © 2026 João Rafael.**
 

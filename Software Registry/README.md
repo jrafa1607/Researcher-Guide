@@ -1,117 +1,120 @@
-### 📑 Guia para Registro de Software no INPI
+### 📑 Guide to Software Registration at INPI (Brazil)
 
-Este guia descreve um passo a passo para realizar o registro de programas de computador junto ao Instituto Nacional da Propriedade Industrial (**INPI**). 
-Este respositório serve como um mapa de referência para pesquisadores gerarem hashes, formatarem a documentação e navegarem pelos portais federais.
-Este procedimento foi desenvolvido buscando facilitar e orientar o processo de Registro de Software. 
-Todo o procedimento é baseado no **[Manual para Registro de Software](https://www.gov.br/inpi/pt-br/servicos/programas-de-computador/programa-de-computador-manual-completo)**.
+This guide describes, step by step, how to register a computer program with Brazil's National Institute of Industrial Property (**INPI**).
+It is a reference map for researchers to generate the hash, prepare the documentation, and navigate the federal portals.
+The procedure is based on INPI's official **[Software Registration Manual](https://www.gov.br/inpi/pt-br/servicos/programas-de-computador/programa-de-computador-manual-completo)** (in Portuguese).
 
----
+| Item | Summary |
+| :--- | :--- |
+| **Fee** | R$ 210.00 (service code 730). INPI offers no discount for software services. |
+| **Estimated time** | Up to 8 calendar days for the certificate, according to the official service page. |
+| **Official service page** | [Solicitar o registro de programa de computador](https://www.gov.br/pt-br/servicos/solicitar-o-registro-de-programa-de-computador) |
 
-### Pré-requisitos e Portais Necessários
-
-Antes de iniciar o processo, certifique-se de possuir cadastro ativo nas seguintes plataformas do governo federal:
-
-* **[Conta Gov.br](https://sso.acesso.gov.br/)**: Conta de Pessoa física ou jurídica, com nével **Prata** ou **Ouro**.
-* **[Portal e-INPI](https://busca.inpi.gov.br/pePI/)**: Sistema principal para gerar guias de recolhimento, peticionamentos e acompanhar o status do registro.
+*Fees and deadlines change; always confirm them on the official INPI pages before paying.*
 
 ---
 
-### Geração do Hash Criptográfico (Resumo Digital)
+### Prerequisites and Required Portals
 
-O INPI não armazena o código-fonte legível do software que se deseja registrar. 
-Para garantir a segurança da informação do software, você deve gerar um **Valor Hash ( Preferencialmente, com o Algoritmo SHA-256 )** do código-fonte. 
-Para isso, Compacte todo o diretório do seu código-fonte em um único arquivo (ex: `codigo_fonte.zip` ou `codigo_fonte.tar.gz`). 
-Abra o terminal do seu sistema operacional e execute o comando correspondente para extrair a chave de 64 caracteres:
+Before starting, make sure you have active accounts on the following federal platforms:
+
+* **[Gov.br account](https://sso.acesso.gov.br/)**: individual or company account at the **Silver (Prata)** or **Gold (Ouro)** level, required for the digital signature.
+* **[e-INPI portal](https://busca.inpi.gov.br/pePI/)**: INPI's main system for issuing payment slips, filing petitions, and tracking the registration status.
+
+---
+
+### Step 1: Generate the Cryptographic Hash (Digital Summary)
+
+INPI does not store the readable source code of the software being registered.
+To protect the source code, you submit a **hash value (preferably SHA-256)** of it instead.
+Compress the whole source code directory into a single file (e.g., `source_code.zip` or `source_code.tar.gz`), open your operating system's terminal, and run the matching command to obtain the 64-character key:
 
 ```bash
-# No Linux / macOS
-shasum -a 256 codigo_fonte.zip
+# Linux / macOS
+shasum -a 256 source_code.zip
 
-# No Windows (PowerShell)
-Get-FileHash codigo_fonte.zip -Algorithm SHA256
+# Windows (PowerShell)
+Get-FileHash source_code.zip -Algorithm SHA256
 ```
 
-Concluída a geração do Hash, **Copie o Valor** gerado e **guarde-o** em um local seguro. 
-Este valor será utilizado no formulário do INPI posteriormente no preenchimento do Formulário Eletrônico.
+**Copy the generated value** and **store it**, together with the exact compressed file, in a safe place.
+You will paste this value into the electronic form in Step 3, and the archived file is your proof if the registration is ever challenged.
 
 ---
 
-### Emissão e Pagamento da GRU (Guia de Recolhimento da União)
+### Step 2: Issue and Pay the GRU (Federal Payment Slip)
 
-Todo registro de software possui uma taxa federal obrigatória que deve ser paga antes da abertura do pedido.
-Esta taxa é chamada **Guia de Recolhimento da União (GRU)**.
-Para realizar o pagamento, siga os seguintes passos:
+Every software registration has a mandatory federal fee, paid before the application is filed, through a **Guia de Recolhimento da União (GRU)**:
 
-1. Acesse o **[Sistema de Emissão de GRU do INPI](https://meu.inpi.gov.br/pag/)**.
-2. Faça o login com suas credenciais do e-INPI / Gov.br.
-3. No campo **Tipo de Serviço:**, escolha *Registro de Programas de Computador*
-4. No campo **Serviço:**, escolha *Pedido de registro de programa de computador (Código do Serviço: **730**)*
-5. Faça o **Download da GRU (Gerar Boleto)**.
-6. Realize o **Pagamento da GRU**.
-7. Guarde as seguintes informações: **Comprovante de Pagamento** e o **Número da GRU**
+1. Go to **[INPI's GRU issuing system](https://meu.inpi.gov.br/pag/)**.
+2. Log in with your e-INPI / Gov.br credentials.
+3. Under **Tipo de Serviço** (service type), choose *Registro de Programas de Computador*.
+4. Under **Serviço** (service), choose *Pedido de registro de programa de computador* (**service code 730**).
+5. **Download the GRU** (*Gerar Boleto*).
+6. **Pay the GRU**.
+7. Keep the **payment receipt** and the **GRU number**.
 
 ---
 
-### Preenchimento do Formulário Eletrônico (e-Software)
+### Step 3: Fill in the Electronic Form (e-Software)
 
-O sistema do INPI pode levar de 24 a 48 horas úteis para compensar o pagamento e liberar o formulário.
-Com a GRU compensada pelo banco, o formulário de peticionamento estará desbloqueado. Sendo assim, basta seguir os seguintes passos:
+INPI may take 24 to 48 business hours to process the payment and unlock the form.
+Once the GRU payment has cleared, follow these steps:
 
-1. Acesse o Sistema de Peticionamento Eletrônico: **[e-Software](https://gru.inpi.gov.br/peticionamentoeletronico/)**.
-2. Insira o número da GRU paga para iniciar o preenchimento da petição.
-3. Insira as informações técnicas solicitadas:
-* **Título do Software:** Nome oficial do programa de computador.
-* **Linguagem de Programação:** As linguagens utilizadas no desenvolvimento.
-* **Data de Criação:** Data em que o software se tornou funcional.
-* **Campo de Aplicação:** Categorize o escopo do software com base na tabela internacional fornecida pelo próprio INPI.
-* **Resumo Digital (Hash):** Cole exatamente a chave **SHA-256** obtida no *Passo 1*.
+1. Open the electronic filing system: **[e-Software](https://gru.inpi.gov.br/peticionamentoeletronico/)**.
+2. Enter the paid GRU number to start the petition.
+3. Provide the requested technical information:
+   * **Software title:** the official name of the program.
+   * **Programming languages:** the languages used in development.
+   * **Creation date:** the date the software became functional.
+   * **Field of application:** categorize the software using the classification table provided by INPI.
+   * **Digital summary (hash):** paste exactly the **SHA-256** key obtained in *Step 1*.
 
 ```
 +-----------------------------------------------------------------+
-|                        Portal e-Software                        |
+|                        e-Software Portal                        |
 +-----------------------------------------------------------------+
 |                                                                 |
-|  Número da GRU: [ 2026XXXXXXXXX ] -> [ VALIDADA ]               |
+|  GRU number: [ 2026XXXXXXXXX ] -> [ VALIDATED ]                 |
 |                                                                 |
-|  Título do Software: [ Nome do Seu App ]                         |
-|  Linguagem: [ Python / TypeScript ]                             |
+|  Software title: [ Your App Name ]                              |
+|  Language: [ Python / TypeScript ]                              |
 |                                                                 |
-|  Resumo Digital (SHA-256):                                      |
+|  Digital summary (SHA-256):                                     |
 |  [ a591a6d40bf420404a01173cfb7a1200150931d871e... ]             |
 |                                                                 |
 +-----------------------------------------------------------------+
-
 ```
 
-*Figura 1: Representação conceitual do formulário de dados no sistema e-Software.*
+*Figure 1: Conceptual representation of the data form in the e-Software system.*
 
 ---
 
-### Assinatura da Declaração de Veracidade (DTD)
+### Step 4: Sign the Declaration of Truthfulness
 
-O último requisito é anexar a *Declaração de Veracidade Ideológica e Especificação Técnica (DTD)* assinada digitalmente. 
+The last requirement is to attach the **Declaração de Veracidade** (declaration of truthfulness), digitally signed:
 
-1. O próprio sistema e-Software gerará um arquivo PDF contendo o resumo dos dados declarados e o valor hash SHA-256.
-2. Faça o download do PDF gerado pelo e-Software.
-3. Acesse o **[Assinador Digital do Gov.br](https://assinador.iti.br/assinatura/index.xhtml)**.
-4. Faça o upload do PDF da DTD e realize a assinatura digital utilizando sua conta Prata ou Ouro.
-5. Faça o download do documento assinado (ele conterá o manifesto de assinatura do Gov.br ao final).
-6. **(Opcional)** Valide o documento assinado no **[Serviço de Validação de Assinaturas Eletrônicas](https://validar.iti.gov.br/)**
-7. Retorne à página do e-Software, faça o upload do PDF assinado e clique em **Protocolar Pedido**.
-
----
-
-### Acompanhamento e Emissão do Certificado
-
-Após o protocolo bem-sucedido, o processo é automatizado. O registro costuma ser publicado na **[RPI (Revista da Propriedade Industrial)](https://revistas.inpi.gov.br/rpi/)** em um prazo médio de **7 a 10 dias**.
-É possível acompanhar a publicação pesquisando pelo seu nome, nome do software ou número de protocolo diretamente no **[Portal de Busca do INPI](https://busca.inpi.gov.br/pePI/)**. <br><br>
-Assim que o status constar como "Concedido", o **Certificado de Registro de Programa de Computador** ficará disponível para download em formato PDF.
-Em caso de dúvidas, é possível entrar em contato com o INPI pela Página do **[Fale Conosco](https://faleconosco.inpi.gov.br/faleconosco/)**.
+1. The e-Software system generates a PDF summarizing the declared data and the SHA-256 hash value.
+2. Download the PDF generated by e-Software.
+3. Go to the **[Gov.br Digital Signer](https://assinador.iti.br/assinatura/index.xhtml)**.
+4. Upload the PDF and sign it digitally with your Silver or Gold account.
+5. Download the signed document (it includes the Gov.br signature manifest at the end).
+6. **(Optional)** Validate the signed document with the **[Electronic Signature Validation Service](https://validar.iti.gov.br/)**.
+7. Return to e-Software, upload the signed PDF, and click **Protocolar Pedido** (file application).
 
 ---
 
-### ⚖️ Aviso Legal
+### Step 5: Track the Application and Download the Certificate
 
-*Este repositório é um guia técnico de referência simplificado. 
-Ele não substitui as consultas aos manuais normativos e as diretrizes atualizadas fornecidas pelo 
-portal oficial do [Ministério do Desenvolvimento, Indústria, Comércio e Serviços / INPI](https://www.google.com/search?q=https%3A%2F%2Fwww.gov.br%2Finpi%2F).*
+After a successful filing, the process is automated. The decision is published in the **[RPI (Revista da Propriedade Industrial)](https://revistas.inpi.gov.br/rpi/)**, issued weekly on Tuesdays.
+You can follow the publication by searching for your name, the software name, or the filing number on the **[INPI Search Portal](https://busca.inpi.gov.br/pePI/)**. <br><br>
+Once the status reads **"Concedido"** (granted), the **Computer Program Registration Certificate** is available for download as a PDF.
+For questions, contact INPI through its **[Contact page](https://faleconosco.inpi.gov.br/faleconosco/)**.
+
+---
+
+### ⚖️ Legal Notice
+
+*This repository is a simplified technical reference guide.
+It does not replace the regulatory manuals and up-to-date guidelines published on the official
+[INPI portal](https://www.gov.br/inpi/).*
