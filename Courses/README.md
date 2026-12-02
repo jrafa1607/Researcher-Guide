@@ -21,6 +21,7 @@ Platforms for courses, certifications, and hands-on labs, grouped by area.
 | [Qualys Training](https://www.qualys.com/training#self-paced) | Free vulnerability management and cloud security courses | 🌐 |
 | [SOCRadar University](https://university.socradar.io/home) | Free threat intelligence and AI security courses (CPE credits) | 🌐 |
 | [TCL Academy](https://thecyberledger.org/) | Low-cost cybersecurity and AI security certifications | 🌐 |
+| [TestAutomation University](https://testautomationu.applitools.com/) | Courses about QA / SAST | 🌐 |
 
 ---
 
