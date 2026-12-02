@@ -13,6 +13,7 @@ Platforms for courses, certifications, and hands-on labs, grouped by area.
 | [Cybrary](https://www.cybrary.it/) | Video courses and certification prep paths | 🌐 |
 | [Fortinet Training](https://www.fortinet.com/br/nse-training) | Free self-paced courses and Fortinet certifications | 🌐 |
 | [Hack & Fix Academy](https://academy.hackandfix.com/) | Short cybersecurity, GRC, and fraud prevention certifications | 🌐 |
+| [Huawei Talent](https://e.huawei.com/en/talent/learning/#/home) | Huawei Training and Certification Portal | 🌐 |
 | [ISC2 Training](https://www.isc2.org/training) | CC, CISSP, and CCSP certifications | 🌐 |
 | [ITCERTS](https://www.itcerts.ca/) | Standards-based certifications (ISO, NIST, AI, privacy, GRC) | 🌐 |
 | [Mastermind Assurance](https://learn.mastermindassurance.com/) | ISO/IEC 27001, 42001, and 27701 Lead Auditor | 🌐 |
