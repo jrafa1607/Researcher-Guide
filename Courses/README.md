@@ -17,6 +17,7 @@ Platforms for courses, certifications, and hands-on labs, grouped by area.
 | [ISC2 Training](https://www.isc2.org/training) | CC, CISSP, and CCSP certifications | 🌐 |
 | [ITCERTS](https://www.itcerts.ca/) | Standards-based certifications (ISO, NIST, AI, privacy, GRC) | 🌐 |
 | [Mastermind Assurance](https://learn.mastermindassurance.com/) | ISO/IEC 27001, 42001, and 27701 Lead Auditor | 🌐 |
+| [OpenAI Academy](https://academy.openai.com/pages/courses) | Courses from OpenAI | 🌐 |
 | [Postman Academy](https://academy.postman.com/) | API Labs from Fundamentals to Advanced | 🌐 |
 | [Qualys Training](https://www.qualys.com/training#self-paced) | Free vulnerability management and cloud security courses | 🌐 |
 | [SOCRadar University](https://university.socradar.io/home) | Free threat intelligence and AI security courses (CPE credits) | 🌐 |
