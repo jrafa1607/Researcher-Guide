@@ -29,7 +29,6 @@ Platforms for courses, certifications, and hands-on labs.
 | [Postman Academy](https://academy.postman.com/) | 🤖 AI & Development | 🌐 |
 | [Qualys Training](https://www.qualys.com/training#self-paced) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [Securiti Education](https://education.securiti.ai/) | 🛡️ Cybersecurity & Certifications | 🌐 |
-| [SkillFront](https://www.skillfront.com/) | 📈 Management, Quality & Agile | 🌐 |
 | [SOCRadar University](https://university.socradar.io/home) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [TCL Academy](https://thecyberledger.org/) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [TestAutomation University](https://testautomationu.applitools.com/) | 🤖 AI & Development | 🌐 |
