@@ -5,7 +5,6 @@ Platforms for courses, certifications, and hands-on labs.
 
 | Platform | Category | Scope |
 | :--- | :--- | :---: |
-| [6SIGMAstudy](https://www.6sigmastudy.com/) | 📈 Management, Quality & Agile | 🌐 |
 | [AI Engineering from Scratch](https://aiengineeringfromscratch.com/) | 🤖 AI & Development | 🌐 |
 | [Cybrary](https://www.cybrary.it/) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [CyberWarFare Labs](https://cyberwarfare.live/) | 🧪 Hands-on Labs & CTF | 🌐 |
@@ -18,12 +17,10 @@ Platforms for courses, certifications, and hands-on labs.
 | [Hack The Box Academy](https://academy.hackthebox.com/) | 🧪 Hands-on Labs & CTF | 🌐 |
 | [Hackviser](https://app.hackviser.com/home) | 🧪 Hands-on Labs & CTF | 🌐 |
 | [Huawei Talent](https://e.huawei.com/en/talent/learning/#/home) | 🛡️ Cybersecurity & Certifications | 🌐 |
-| [Hurricane Electric IPv6 Certification](https://ipv6.he.net/certification/) | 🧪 Hands-on Labs & CTF | 🌐 |
 | [Intel Certifications & Training](https://www.intel.com/content/www/us/en/corporate/certification-training.html) | 🎓 General Education | 🌐 |
 | [ISACA](https://www.isaca.org/credentialing) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [ISC2 Training](https://www.isc2.org/training) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [ITCERTS](https://www.itcerts.ca/) | 🛡️ Cybersecurity & Certifications | 🌐 |
-| [Management and Strategy Institute](https://www.msicertified.com/) | 📈 Management, Quality & Agile | 🌐 |
 | [Mastermind Assurance](https://learn.mastermindassurance.com/) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [MongoDB University](https://learn.mongodb.com/) | 🤖 AI & Development | 🌐 |
 | [OpenAI Academy](https://academy.openai.com/pages/courses) | 🤖 AI & Development | 🌐 |
