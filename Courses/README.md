@@ -19,6 +19,7 @@ Platforms for courses, certifications, and hands-on labs.
 | [Hackviser](https://app.hackviser.com/home) | 🧪 Hands-on Labs & CTF | 🌐 |
 | [Huawei Talent](https://e.huawei.com/en/talent/learning/#/home) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [Intel Certifications & Training](https://www.intel.com/content/www/us/en/corporate/certification-training.html) | 🎓 General Education | 🌐 |
+| [ISACA](https://www.isaca.org/credentialing) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [ISC2 Training](https://www.isc2.org/training) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [ITCERTS](https://www.itcerts.ca/) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [Management and Strategy Institute](https://www.msicertified.com/) | 📈 Management, Quality & Agile | 🌐 |
