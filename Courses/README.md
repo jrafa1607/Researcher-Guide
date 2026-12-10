@@ -11,6 +11,7 @@ Platforms for courses, certifications, and hands-on labs.
 | [CyberWarFare Labs](https://cyberwarfare.live/) | 🧪 Hands-on Labs & CTF | 🌐 |
 | [EF SET](https://www.efset.org/) | 🎓 General Education | 🌐 |
 | [Eu Capacito](https://www.eucapacito.com.br/todos-os-cursos/) | 🎓 General Education | 🇧🇷 |
+| [EXIN](https://www.exin.com/pt-br/certificacoes/) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [Fortinet Training](https://www.fortinet.com/br/nse-training) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [Fundação Bradesco EV](https://www.ev.org.br/cursos) | 🎓 General Education | 🇧🇷 |
 | [Hack & Fix Academy](https://academy.hackandfix.com/) | 🛡️ Cybersecurity & Certifications | 🌐 |
