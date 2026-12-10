@@ -10,6 +10,7 @@ Platforms for courses, certifications, and hands-on labs, grouped by area.
 
 | Platform | What you'll find | Scope |
 | :--- | :--- | :---: |
+| [AI Engineering from Scratch](https://aiengineeringfromscratch.com/) | Free AI engineering paths and courses | 🌐 |
 | [Cybrary](https://www.cybrary.it/) | Video courses and certification prep paths | 🌐 |
 | [Fortinet Training](https://www.fortinet.com/br/nse-training) | Free self-paced courses and Fortinet certifications | 🌐 |
 | [Hack & Fix Academy](https://academy.hackandfix.com/) | Short cybersecurity, GRC, and fraud prevention certifications | 🌐 |
