@@ -26,7 +26,6 @@ Platforms for courses, certifications, and hands-on labs.
 | [OpenAI Academy](https://academy.openai.com/pages/courses) | 🤖 AI & Development | 🌐 |
 | [PortSwigger](https://portswigger.net/web-security) | 🧪 Hands-on Labs & CTF | 🌐 |
 | [Postman Academy](https://academy.postman.com/) | 🤖 AI & Development | 🌐 |
-| [Qualys Training](https://www.qualys.com/training#self-paced) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [Securiti Education](https://education.securiti.ai/) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [SOCRadar University](https://university.socradar.io/home) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [TCL Academy](https://thecyberledger.org/) | 🛡️ Cybersecurity & Certifications | 🌐 |
