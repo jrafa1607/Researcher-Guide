@@ -35,6 +35,7 @@ Platforms for courses, certifications, and hands-on labs.
 | [Securiti Education](https://education.securiti.ai/) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [SENAI Cursos Livres](https://www.sp.senai.br/cursos/cursos-livres) | 🎓 General Education | 🇧🇷 |
 | [SkillFront](https://www.skillfront.com/) | 📈 Management, Quality & Agile | 🌐 |
+| [SMstudy](https://www.smstudy.com/) | 📈 Management, Quality & Agile | 🌐 |
 | [SOCRadar University](https://university.socradar.io/home) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [TCL Academy](https://thecyberledger.org/) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [TestAutomation University](https://testautomationu.applitools.com/) | 🤖 AI & Development | 🌐 |
