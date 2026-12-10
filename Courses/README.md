@@ -27,15 +27,10 @@ Platforms for courses, certifications, and hands-on labs.
 | [PortSwigger](https://portswigger.net/web-security) | 🧪 Hands-on Labs & CTF | 🌐 |
 | [Postman Academy](https://academy.postman.com/) | 🤖 AI & Development | 🌐 |
 | [Qualys Training](https://www.qualys.com/training#self-paced) | 🛡️ Cybersecurity & Certifications | 🌐 |
-| [Scrum.org](https://www.scrum.org/professional-scrum-certifications) | 📈 Management, Quality & Agile | 🌐 |
-| [SCRUMstudy](https://www.scrumstudy.com/) | 📈 Management, Quality & Agile | 🌐 |
 | [Securiti Education](https://education.securiti.ai/) | 🛡️ Cybersecurity & Certifications | 🌐 |
-| [SENAI Cursos Livres](https://www.sp.senai.br/cursos/cursos-livres) | 🎓 General Education | 🇧🇷 |
 | [SkillFront](https://www.skillfront.com/) | 📈 Management, Quality & Agile | 🌐 |
-| [SMstudy](https://www.smstudy.com/) | 📈 Management, Quality & Agile | 🌐 |
 | [SOCRadar University](https://university.socradar.io/home) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [TCL Academy](https://thecyberledger.org/) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [TestAutomation University](https://testautomationu.applitools.com/) | 🤖 AI & Development | 🌐 |
-| [The Council for Six Sigma Certification](https://www.sixsigmacouncil.org/) | 📈 Management, Quality & Agile | 🌐 |
 | [The Hackers Labs](https://labs.thehackerslabs.com/) | 🧪 Hands-on Labs & CTF | 🌐 |
 | [TryHackMe](https://tryhackme.com/) | 🧪 Hands-on Labs & CTF | 🌐 |
