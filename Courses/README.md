@@ -6,6 +6,7 @@ Platforms for courses, certifications, and hands-on labs.
 | Platform | Category | Scope |
 | :--- | :--- | :---: |
 | [AI Engineering from Scratch](https://aiengineeringfromscratch.com/) | 🤖 AI & Development | 🌐 |
+| [CertPreps](https://certpreps.com/) 🛡️ Cybersecurity & Certifications | 🌐 |
 | [CertiProf](https://certiprof.com/) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [CompTia](https://www.comptia.org/en-em/certifications/#all) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [Cybrary](https://www.cybrary.it/) | 🛡️ Cybersecurity & Certifications | 🌐 |
