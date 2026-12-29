@@ -7,6 +7,7 @@ Platforms for courses, certifications, and hands-on labs.
 | :--- | :--- | :---: |
 | [AI Engineering from Scratch](https://aiengineeringfromscratch.com/) | 🤖 AI & Development | 🌐 |
 | [CertiProf](https://certiprof.com/) | 🛡️ Cybersecurity & Certifications | 🌐 |
+| [CompTia](https://www.comptia.org/en-em/certifications/#all) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [Cybrary](https://www.cybrary.it/) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [CyberWarFare Labs](https://cyberwarfare.live/) | 🧪 Hands-on Labs & CTF | 🌐 |
 | [EF SET](https://www.efset.org/) | 🎓 General Education | 🌐 |
