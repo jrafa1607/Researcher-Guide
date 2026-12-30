@@ -12,6 +12,7 @@ Platforms for courses, certifications, and hands-on labs.
 | [CompTia](https://www.comptia.org/en-em/certifications/#all) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [Cybrary](https://www.cybrary.it/) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [CyberWarFare Labs](https://cyberwarfare.live/) | 🧪 Hands-on Labs & CTF | 🌐 |
+| [Databrics Training and Certifications](https://www.databricks.com/learn/training/certification#accreditations) |  🤖 AI & Development | 🌐 |
 | [EF SET](https://www.efset.org/) | 🎓 General Education | 🌐 |
 | [Eu Capacito](https://www.eucapacito.com.br/todos-os-cursos/) | 🎓 General Education | 🇧🇷 |
 | [EXIN](https://www.exin.com/pt-br/certificacoes/) | 🛡️ Cybersecurity & Certifications | 🌐 |
