@@ -27,6 +27,7 @@ Platforms for courses, certifications, and hands-on labs.
 | [Mastermind Assurance](https://learn.mastermindassurance.com/) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [MongoDB University](https://learn.mongodb.com/) | 🤖 AI & Development | 🌐 |
 | [OpenAI Academy](https://academy.openai.com/pages/courses) | 🤖 AI & Development | 🌐 |
+| [Pentesting Exams](https://pentestingexams.com/) | 🛡️ Cybersecurity & Certifications | 🌐 |
 | [PortSwigger](https://portswigger.net/web-security) | 🧪 Hands-on Labs & CTF | 🌐 |
 | [Postman Academy](https://academy.postman.com/) | 🤖 AI & Development | 🌐 |
 | [Securiti Education](https://education.securiti.ai/) | 🛡️ Cybersecurity & Certifications | 🌐 |
